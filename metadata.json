@@ -1,0 +1,6 @@
+{
+  "name": "UAH-TER",
+  "description": "Plataforma web colaborativa de acceso abierto para consultar y reportar en tiempo real el estado de disponibilidad, higiene e insumos de los baños del campus UAH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

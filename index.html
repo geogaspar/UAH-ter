@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UAH-TER — Estado de baños campus UAH</title>
+    <meta
+      name="description"
+      content="Plataforma web colaborativa de acceso abierto para consultar y reportar en tiempo real el estado de disponibilidad, higiene e insumos de los baños del campus UAH."
+    />
+    <meta property="og:title" content="UAH-TER — Estado de baños campus UAH" />
+    <meta
+      property="og:description"
+      content="Consulta y reporta en tiempo real la disponibilidad, higiene y abastecimiento de los baños del campus de la Universidad Alberto Hurtado."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#F7F8F7" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Lora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        if (localStorage.getItem('uah-ter-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#F7F8F7] text-[#1D2124] dark:bg-[#121413] dark:text-[#F4F6F5] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
